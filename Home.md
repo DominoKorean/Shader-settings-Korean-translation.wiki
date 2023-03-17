@@ -2,5 +2,5 @@
 <br/>
 
 ### QnA
-* #### [압축 파일을 수정할 수 없습니다.(다른 프로세스가 파일을 사용 중이기 때문에 프로세스가 액세스 할 수 없습니다.)]()
+* #### [압축 파일을 수정할 수 없습니다.(다른 프로세스가 파일을 사용 중이기 때문에 프로세스가 액세스 할 수 없습니다.)](https://github.com/DominoKorean/Shader-settings-Korean-translation/wiki/%EC%95%95%EC%B6%95-%ED%8C%8C%EC%9D%BC%EC%9D%84-%EC%88%98%EC%A0%95%ED%95%A0-%EC%88%98-%EC%97%86%EC%8A%B5%EB%8B%88%EB%8B%A4.(%EB%8B%A4%EB%A5%B8-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4%EA%B0%80-%ED%8C%8C%EC%9D%BC%EC%9D%84-%EC%82%AC%EC%9A%A9-%EC%A4%91%EC%9D%B4%EA%B8%B0-%EB%95%8C%EB%AC%B8%EC%97%90-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4%EA%B0%80-%EC%95%A1%EC%84%B8%EC%8A%A4-%ED%95%A0-%EC%88%98-%EC%97%86%EC%8A%B5%EB%8B%88%EB%8B%A4.))
 * #### [파일을 넣었는데 적용이 되지 않음]()
