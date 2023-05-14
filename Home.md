@@ -1,4 +1,4 @@
-### [번역 참여시 주의사항](https://github.com/DominoKorean/Shader-settings-Korean-translation/wiki/%EB%B2%88%EC%97%AD-%EC%B0%B8%EC%97%AC%EC%8B%9C-%EC%A3%BC%EC%9D%98%EC%82%AC%ED%95%AD)
+### [번역 참여](https://github.com/DominoKorean/Shader-settings-Korean-translation/wiki/%EB%B2%88%EC%97%AD-%EC%B0%B8%EC%97%AC)
 
 <br/>
 
