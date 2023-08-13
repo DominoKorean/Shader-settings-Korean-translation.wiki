@@ -2,7 +2,7 @@
 
 <br/>
 
-### [셰이더 번역본 다운로드하는 법](https://github.com/DominoKorean/Shader-settings-Korean-translation/wiki/%EC%85%B0%EC%9D%B4%EB%8D%94-%EB%B2%88%EC%97%AD%EB%B3%B8-%EC%A0%81%EC%9A%A9%EB%B2%95)
+### [셰이더 번역본 적용법](https://github.com/DominoKorean/Shader-settings-Korean-translation/wiki/%EC%85%B0%EC%9D%B4%EB%8D%94-%EB%B2%88%EC%97%AD%EB%B3%B8-%EC%A0%81%EC%9A%A9%EB%B2%95)
 
 <br/>
 
